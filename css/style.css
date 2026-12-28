@@ -10134,3 +10134,29 @@ textarea.form-control {
 .yx-header-credit a { color:#0d5fa5!important; font-size:14px; font-weight:900!important; text-decoration:none; }
 .yx-header-credit a:hover { color:#102b4e!important; text-decoration:underline; }
 @media (max-width:767.98px) { .yx-header-credit { text-align:center; padding:9px 12px; font-size:12px; } .yx-header-credit a { font-size:13px; } }
+
+
+/* YoungXCode header attribution */
+.yx-header-credit-bar {
+  width: 100%;
+  background: #f7f9fc;
+  border-bottom: 1px solid rgba(20, 35, 60, 0.07);
+  padding: 7px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 10px;
+  line-height: 1.5;
+  letter-spacing: .35px;
+  text-align: right;
+}
+.yx-header-credit-bar span { color: #7b8492; font-weight: 400; }
+.yx-header-credit-bar a {
+  color: #1769aa;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.yx-header-credit-bar a:hover,
+.yx-header-credit-bar a:focus { color: #0d4778; text-decoration: none; }
+@media (max-width: 767.98px) {
+  .yx-header-credit-bar { padding: 6px 0; font-size: 9px; text-align: center; }
+}
