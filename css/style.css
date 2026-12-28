@@ -10143,27 +10143,30 @@ textarea.form-control {
 .yx-header-credit-bar {
   position: relative;
   z-index: 20;
-  display: block;
-  width: 100%;
+  display: table;
+  width: auto;
+  max-width: calc(100% - 24px);
+  margin-left: auto;
   background: #071a32;
   border-top: 2px solid #f4b400;
   border-bottom: 1px solid rgba(255,255,255,.18);
-  padding: 7px 0;
+  border-bottom-left-radius: 7px;
+  padding: 5px 18px;
   color: #ffffff;
   font-family: "Poppins", sans-serif;
-  font-size: 13px;
-  line-height: 1.35;
+  font-size: 12px;
+  line-height: 1.3;
   letter-spacing: .02em;
   text-align: right;
   box-shadow: 0 3px 10px rgba(4,18,35,.18);
 }
-.yx-header-credit-bar .container { display: flex; justify-content: flex-end; align-items: center; }
-.yx-header-credit-bar span { color: #ffffff; font-size: 12px; font-weight: 600; margin-right: 5px; }
-.yx-header-credit-bar a { display: inline-block; color: #ffffff!important; font-size: 14px; font-weight: 800; text-decoration: none; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.yx-header-credit-bar .container { display: flex; justify-content: flex-end; align-items: center; width: auto; padding: 0; }
+.yx-header-credit-bar span { color: #ffffff; font-size: 11px; font-weight: 600; margin-right: 5px; }
+.yx-header-credit-bar a { display: inline-block; color: #ffffff!important; font-size: 13px; font-weight: 800; text-decoration: none; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
 .yx-header-credit-bar a:hover, .yx-header-credit-bar a:focus { color: #ffd45c!important; text-decoration: underline; }
 @media (max-width: 767.98px) {
-  .yx-header-credit-bar { padding: 7px 0; text-align: center; font-size: 12px; }
+  .yx-header-credit-bar { display: table; margin: 0 auto; max-width: calc(100% - 24px); padding: 5px 14px; text-align: center; font-size: 11px; border-bottom-left-radius: 7px; }
   .yx-header-credit-bar .container { justify-content: center; }
-  .yx-header-credit-bar span { font-size: 11px; }
-  .yx-header-credit-bar a { font-size: 13px; }
+  .yx-header-credit-bar span { font-size: 10px; }
+  .yx-header-credit-bar a { font-size: 12px; }
 }
