@@ -10139,31 +10139,31 @@ textarea.form-control {
 
 
 
-/* Clear, more readable YoungXCode attribution below the main navigation */
+/* Compact, prominent YoungXCode attribution below the main navigation */
 .yx-header-credit-bar {
   position: relative;
   z-index: 20;
   display: block;
   width: 100%;
   background: #071a32;
-  border-top: 3px solid #f4b400;
+  border-top: 2px solid #f4b400;
   border-bottom: 1px solid rgba(255,255,255,.18);
-  padding: 15px 0;
+  padding: 7px 0;
   color: #ffffff;
   font-family: "Poppins", sans-serif;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: .025em;
+  font-size: 13px;
+  line-height: 1.35;
+  letter-spacing: .02em;
   text-align: right;
-  box-shadow: 0 5px 16px rgba(4,18,35,.22);
+  box-shadow: 0 3px 10px rgba(4,18,35,.18);
 }
 .yx-header-credit-bar .container { display: flex; justify-content: flex-end; align-items: center; }
-.yx-header-credit-bar span { color: #ffffff; font-size: 15px; font-weight: 600; margin-right: 6px; }
-.yx-header-credit-bar a { display: inline-block; color: #ffffff!important; font-size: 17px; font-weight: 800; text-decoration: none; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.yx-header-credit-bar span { color: #ffffff; font-size: 12px; font-weight: 600; margin-right: 5px; }
+.yx-header-credit-bar a { display: inline-block; color: #ffffff!important; font-size: 14px; font-weight: 800; text-decoration: none; text-shadow: 0 1px 2px rgba(0,0,0,.35); }
 .yx-header-credit-bar a:hover, .yx-header-credit-bar a:focus { color: #ffd45c!important; text-decoration: underline; }
 @media (max-width: 767.98px) {
-  .yx-header-credit-bar { padding: 13px 0; text-align: center; font-size: 14px; }
+  .yx-header-credit-bar { padding: 7px 0; text-align: center; font-size: 12px; }
   .yx-header-credit-bar .container { justify-content: center; }
-  .yx-header-credit-bar span { font-size: 14px; }
-  .yx-header-credit-bar a { font-size: 15px; }
+  .yx-header-credit-bar span { font-size: 11px; }
+  .yx-header-credit-bar a { font-size: 13px; }
 }
