@@ -10105,3 +10105,26 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+/* YoungXCode coaching-site refinements */
+:root { --yx-navy: #102b4e; --yx-blue: #1769aa; --yx-sky: #eaf3fb; }
+.yx-header-credit { width:100%; text-align:right; padding:7px max(20px, calc((100% - 1140px)/2)); background:#f4f7fb; color:#52657a; font-size:11px; letter-spacing:.03em; }
+.yx-header-credit a,.yx-brand-footer a { color:var(--yx-blue); font-weight:600; }
+.ftco-navbar-light .navbar-brand { color:var(--yx-navy)!important; font-weight:800; }
+.ftco-navbar-light .navbar-nav > .nav-item > .nav-link { font-weight:600; }
+.hero-wrap .overlay { background:linear-gradient(110deg,rgba(8,30,58,.88),rgba(14,69,112,.52)); }
+.hero-wrap .slider-text h1 { max-width:760px; font-weight:800; line-height:1.15; }
+.hero-wrap .subheading { color:#bfe1ff; font-weight:700; letter-spacing:.12em; text-transform:uppercase; }
+.btn-primary { background:var(--yx-blue)!important; border-color:var(--yx-blue)!important; border-radius:6px; }
+.btn-secondary { border-radius:6px; }
+.heading-section h2 { color:var(--yx-navy); font-weight:800; }
+.course-category { border-radius:10px; overflow:hidden; }
+.project-wrap,.services,.blog-entry,.login-wrap { border-radius:12px; overflow:hidden; box-shadow:0 10px 35px rgba(16,43,78,.08); }
+.project-wrap .text { min-height:190px; }
+.yx-brand-footer { margin:22px 0 0; padding:22px 12px 6px; border-top:1px solid rgba(255,255,255,.14); text-align:center; color:rgba(255,255,255,.78); font-size:13px; }
+.yx-brand-footer p { margin:6px 0 0; }
+.yx-brand-footer strong { color:#fff; }
+.yx-brand-footer a { color:#b9dcff; }
+.yx-enquiry-form .form-control { border-radius:6px; min-height:46px; }
+.yx-enquiry-form textarea.form-control { min-height:100px; }
+@media (max-width:767.98px) { .yx-header-credit { text-align:center; padding:8px 12px; } .hero-wrap .slider-text h1 { font-size:34px; } .ftco-section { padding:4em 0; } .project-wrap .text { min-height:0; } }
