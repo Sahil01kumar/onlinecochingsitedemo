@@ -10136,27 +10136,28 @@ textarea.form-control {
 @media (max-width:767.98px) { .yx-header-credit { text-align:center; padding:9px 12px; font-size:12px; } .yx-header-credit a { font-size:13px; } }
 
 
-/* YoungXCode header attribution */
+
+
+
+/* Clear, single YoungXCode attribution below the main navigation */
 .yx-header-credit-bar {
+  display: block;
   width: 100%;
-  background: #f7f9fc;
-  border-bottom: 1px solid rgba(20, 35, 60, 0.07);
-  padding: 7px 0;
+  background: #102b4e;
+  border: 0;
+  padding: 9px 0;
+  color: #dce8f5;
   font-family: "Poppins", sans-serif;
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.5;
-  letter-spacing: .35px;
+  letter-spacing: .02em;
   text-align: right;
 }
-.yx-header-credit-bar span { color: #7b8492; font-weight: 400; }
-.yx-header-credit-bar a {
-  color: #1769aa;
-  font-weight: 600;
-  text-decoration: none;
-  transition: color .2s ease;
-}
-.yx-header-credit-bar a:hover,
-.yx-header-credit-bar a:focus { color: #0d4778; text-decoration: none; }
+.yx-header-credit-bar .container { display: flex; justify-content: flex-end; align-items: center; }
+.yx-header-credit-bar span { color: #c3d2e2; font-weight: 400; margin-right: 4px; }
+.yx-header-credit-bar a { color: #ffffff; font-weight: 700; text-decoration: none; }
+.yx-header-credit-bar a:hover, .yx-header-credit-bar a:focus { color: #ffffff; text-decoration: underline; }
 @media (max-width: 767.98px) {
-  .yx-header-credit-bar { padding: 6px 0; font-size: 9px; text-align: center; }
+  .yx-header-credit-bar { padding: 8px 0; text-align: center; }
+  .yx-header-credit-bar .container { justify-content: center; }
 }
